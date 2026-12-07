@@ -2,20 +2,30 @@
 
 Google Sign-In restricted to company emails (`@hbplus.fit`), with a protected dashboard, role-based access (Admin / User) and user data stored in Supabase.
 
+## Links
+
+| | |
+|---|---|
+| **Live demo** | [https://hbplus-app-assignment.netlify.app](https://hbplus-app-assignment.netlify.app) |
+| **GitHub repository** | [https://github.com/Abhishek07git/hbplusAuth](https://github.com/Abhishek07git/hbplusAuth) |
+
+> Only `@hbplus.fit` accounts can sign in. Any other account, such as Gmail, sees *"Access restricted. Please login using your official domain email."*
+
 ## Table of Contents
 
-1. [Features](#features)
-2. [Tech Stack](#tech-stack)
-3. [Project Structure](#project-structure)
-4. [Setup Instructions](#setup-instructions)
-5. [Authentication Flow](#authentication-flow)
-6. [How Domain Restriction Works](#how-domain-restriction-works)
-7. [Roles](#roles)
-8. [Testing Locally Without a Company Email](#testing-locally-without-a-company-email)
-9. [Security Notes](#security-notes)
-10. [Deployment](#deployment)
-11. [Uploading to GitHub](#uploading-to-github)
-12. [Troubleshooting](#troubleshooting)
+1. [Links](#links)
+2. [Features](#features)
+3. [Tech Stack](#tech-stack)
+4. [Project Structure](#project-structure)
+5. [Setup Instructions](#setup-instructions)
+6. [Authentication Flow](#authentication-flow)
+7. [How Domain Restriction Works](#how-domain-restriction-works)
+8. [Roles](#roles)
+9. [Testing Locally Without a Company Email](#testing-locally-without-a-company-email)
+10. [Security Notes](#security-notes)
+11. [Deployment](#deployment)
+12. [Uploading to GitHub](#uploading-to-github)
+13. [Troubleshooting](#troubleshooting)
 
 ## Features
 
@@ -72,7 +82,22 @@ hbplus-auth/
 - A [Supabase](https://supabase.com) account and project
 - A Google account with access to [Google Cloud Console](https://console.cloud.google.com)
 
-### Step 1: Create the project and install packages
+### Step 1: Get the code
+
+Clone the repository and install the packages:
+
+```bash
+git clone https://github.com/Abhishek07git/hbplusAuth.git
+cd hbplusAuth
+npm install
+```
+
+Then continue with Step 2. (To build it from scratch instead, see below.)
+
+#### Starting from scratch
+
+Create the project and install packages
+
 
 ```bash
 npm create vite@latest hbplus-auth -- --template react
@@ -287,7 +312,7 @@ git init
 git add .
 git commit -m "Initial commit: Google auth with Supabase"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/hbplus-auth.git
+git remote add origin https://github.com/Abhishek07git/hbplusAuth.git
 git push -u origin main
 ```
 
